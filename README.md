@@ -1,7 +1,7 @@
 <!-- ======================= HEADER ======================= -->
 
 <p align="center">
-  <img src="./banner.png" width="100%" />
+  <img src="./Sonia Shurmi Developer Portfolio Hero.png" width="100%" />
 </p>
 
 <h3 align="center">Junior Full Stack Web Developer</h3>
