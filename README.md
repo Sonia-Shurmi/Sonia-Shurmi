@@ -4,7 +4,7 @@
   <img src="./banner.png" width="100%" />
 </p>
 
-<h3 align="center">Front End Web Developer | React & Next.js Enthusiast</h3>
+<h3 align="center">Junior Full Stack Web Developer</h3>
 
 <p align="center">
   Passionate about building modern, responsive and user-friendly web applications.
